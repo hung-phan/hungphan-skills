@@ -29,14 +29,14 @@ like a report to a committee.
 
 ## Why This Exists
 
-**Problem**: Handed a stack of related documents, the default output is a summary — each
-source compressed separately, which loses how the sources relate.
+**Problem**: Handed a stack of related documents, the default output is a summary. Each source
+gets compressed on its own, which loses the one thing that matters: how they relate.
 
 **Key insight**: The value is in the seams. Comment threads carry the live disagreements the
-bodies never state; code states what shipped where the design stated intent.
+bodies never state. Code states what shipped where the design stated intent.
 
-**Reach for this when**: Several documents need to be made sense of together — how they fit,
-whether efforts overlap, what is missing — even when the ask starts small.
+**Reach for this when**: Several documents have to be made sense of together. How they fit,
+whether efforts overlap, what is missing. This applies even when the ask starts small.
 
 ## The 4 phases
 
