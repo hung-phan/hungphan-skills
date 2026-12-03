@@ -38,6 +38,52 @@ bodies never state. Code states what shipped where the design stated intent.
 **Reach for this when**: Several documents have to be made sense of together. How they fit,
 whether efforts overlap, what is missing. This applies even when the ask starts small.
 
+## Trust nothing completely, including yourself
+
+Sources arrive with unequal standing and the format hides that unless you make it explicit. A
+design doc states intent. A diagram states a wish drawn as a line. A comment states what one
+person thinks today. Code states what shipped. Treating these as one kind of fact is the main
+way a synthesis memo goes wrong, and it goes wrong confidently, which is worse.
+
+So grade every claim before you use it, and carry the grade into the memo.
+
+| Status | What it means | How it earns the grade |
+|---|---|---|
+| Read it myself | I opened the implementation and saw it | file path, config value, test name |
+| Drawn or asserted | A doc or diagram says so, I did not verify | cite the source, mark it unverified |
+| Contested | 2 people disagree in writing | quote both, say which way you lean |
+| Unmeasured | A target exists, the current value does not | name who would own the measurement |
+| Mine | My own inference from the above | mark it, so it is separable |
+
+Four habits make the grading real.
+
+**A diagram arrow is a claim, not an implementation.** Boxes and lines are the cheapest thing
+in engineering to draw and the most expensive to build. When a diagram shows data flowing from
+A to B, go find the thing that moves it. Very often the arrow is exactly the work that has not
+been done, drawn as though it already carries, and saying so is the most useful sentence in the
+memo. The same applies to a cylinder that implies persistence, and to a box with no outbound
+arrow, which means whatever it computes does not leave.
+
+**Read the author's own framing and honour it.** A document that calls itself a work in
+progress, says it is "not a finalized design", or asks you to challenge its assumptions is a
+thinking artifact. Citing it as a decision misrepresents it and embarrasses you both. A dated
+plan written from a vantage point months before you read it is evidence about that moment, not
+about now. Quote the hedge when you cite the doc.
+
+**Look for what is absent, not only what is present.** Run your own checklist across each
+diagram and doc: where does the data land, what records the decision, what writes state back,
+who owns each box. An omission in the drawing people will build from is a finding, and it is
+invisible if you only read what is there.
+
+**Grade your own claims hardest.** You will have a thesis by the time you write, and a thesis
+makes every source look like it agrees with you. Before drafting, write down what would have to
+be true for you to be wrong, and go look for it specifically. Then mark your inferences in the
+memo so a reader can discount them independently of the evidence.
+
+When a reader corrects a fact, re-derive rather than defend. A correction often makes the
+argument stronger: "the data is not captured" becoming "the data is captured and then dropped"
+turns an expensive build into a cheap fix.
+
 ## The 4 phases
 
 ### 1. Gather exhaustively
@@ -70,8 +116,8 @@ the memo. It separates a memo people trust from one they have to re-verify.
 
 ### 2. Map, looking for specific shapes
 
-Do not map by topic. Map by looking for these shapes, which are the ones that turn out to
-carry the argument. `references/finding-patterns.md` has the full list with worked examples;
+Do not map by topic. Map by looking for these shapes, carrying each one's grade from the
+section above. These are the shapes that turn out to carry the argument. `references/finding-patterns.md` has the full list with worked examples;
 the high-value ones:
 
 - **The same finding in a different vocabulary.** One team's 4-word gap row is another
@@ -183,7 +229,11 @@ Title
 one line on what this is and who wrote it
 one line on what it covers, and a pointer to the sources
 
-The question               what prompted this, in one or 2 lines
+The map                    a mermaid mindmap branched by epistemic status, not by topic:
+                           read in the code / drawn but unverified / contested / unmeasured /
+                           placement open / my own claims. Orients a reader in one screen, and
+                           forces you to grade everything before you argue from it.
+The question               what prompted this, in 1 or 2 lines
 What I think               the hypothesis, stated plainly, with its consequences
 What exists today          the evidence, as bulleted claims with bold leads
 Why the gap matters        the mechanism, early
@@ -195,5 +245,6 @@ What I would do next        numbered, cheapest first, each tied to existing work
 Still unanswered           grouped questions
 
 Appendices                 formulas, inventories, per-component detail
-Sources                    grouped, with what each one supports, and what you did not read
+Sources                    grouped, with what each one supports, its self-declared status
+                           such as draft or WIP or a stale date, and what you did not read
 ```

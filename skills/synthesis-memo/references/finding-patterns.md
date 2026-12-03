@@ -174,6 +174,41 @@ days out whose prerequisite was already a week overdue.
 **How to spot it.** Note the date on every source and compare it to today. Search for the same
 capability name within a single document and read every hit.
 
+## 11. The arrow that is a claim
+
+**Shape.** A diagram shows data flowing from A to B, or a cylinder implying a durable store, or
+a box with no outbound arrow. None of it is load-bearing until something implements it.
+
+**Why it matters.** Diagrams are what people build from, so an arrow drawn as though it already
+carries is the most consequential kind of unverified claim. It is also the cheapest to check.
+
+**Example.** A feed diagram showed `impressions: shown, order, position` flowing from the
+clients into the compute plane. Rows with exactly those fields did exist, 13 months deep, and
+were then aggregated to a rate per widget, with the identifier that would tie one row to a
+decision carrying an unmeasured fill rate. The arrow was the work, drawn as the status quo. In
+the same diagram a `Context store` cylinder implied persistence, while the store that actually
+existed was per-run and in memory, and a `Journey Intelligence` box had no outbound arrow at
+all, so whatever it computed did not leave.
+
+**How to spot it.** For each arrow, name the thing that moves the data and read it. For each
+cylinder, find the TTL. For each box, check that something consumes its output.
+
+## 12. What the diagram omits
+
+**Shape.** A capability that should appear in a design and simply is not drawn.
+
+**Why it matters.** An omission is invisible if you only read what is on the page, and it
+propagates into every implementation that treats the diagram as the spec.
+
+**Example.** A full serving-and-compute diagram contained no decision log, no sampling
+probability, and no exposure record anywhere, even though those were the subject of a ranked
+gap in the platform architecture document. Nobody drawing it was hiding anything. The concept
+simply was not in frame.
+
+**How to spot it.** Keep a fixed checklist and run it against every diagram: where does the
+data land, what records the decision, what writes state back out, who owns each box, what
+happens on failure. Omissions show up as checklist rows you cannot fill.
+
 ## Recording the map
 
 Before writing, you should be able to fill this in. If a row is empty, you have not finished
@@ -191,5 +226,7 @@ reading.
 | Repeated reductions | |
 | The number nobody has | |
 | Live disagreements | who, both sides |
+| Arrows that are claims | which, and what is underneath |
+| Omissions | checklist rows nobody filled |
 | Unanswered questions | who asked, where |
 | Not read | |
