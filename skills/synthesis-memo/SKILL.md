@@ -84,6 +84,24 @@ When a reader corrects a fact, re-derive rather than defend. A correction often 
 argument stronger: "the data is not captured" becoming "the data is captured and then dropped"
 turns an expensive build into a cheap fix.
 
+### Put the grade in the diagram, and the diagram in an appendix
+
+A diagram earns its space by showing relationships the prose cannot. A mindmap of a flat list
+does not: 30 leaf nodes in 6 branches is a bulleted list that has become harder to read, and a
+table beats it every time. So reach for a diagram only when there is a path, a cycle or a
+boundary to show.
+
+When you do draw one, draw the components and encode the grade as styling rather than adding a
+separate trust diagram. A 4-class `classDef` carries it: verified, drawn but unverified, broken,
+undecided. The payoff is that a reader sees the argument in the colours, because the broken
+nodes sit exactly where the claim says they do. Two views usually cover it: the components with
+their real edges, and the loop as drawn against the loop that actually closes.
+
+Keep diagrams in an appendix with the other dense material, and do not reference them from the
+body. The body should read straight through, and a reader who wants the picture will find it.
+Anything that is a disagreement rather than a component (contested calls, unmeasured numbers,
+your own inferences) belongs in a table next to the diagram, not in it.
+
 ## The 4 phases
 
 ### 1. Gather exhaustively
@@ -229,10 +247,6 @@ Title
 one line on what this is and who wrote it
 one line on what it covers, and a pointer to the sources
 
-The map                    a mermaid mindmap branched by epistemic status, not by topic:
-                           read in the code / drawn but unverified / contested / unmeasured /
-                           placement open / my own claims. Orients a reader in one screen, and
-                           forces you to grade everything before you argue from it.
 The question               what prompted this, in 1 or 2 lines
 What I think               the hypothesis, stated plainly, with its consequences
 What exists today          the evidence, as bulleted claims with bold leads
@@ -244,7 +258,7 @@ What it adds up to         the thread, the instances, the convergence table
 What I would do next        numbered, cheapest first, each tied to existing work
 Still unanswered           grouped questions
 
-Appendices                 formulas, inventories, per-component detail
+Appendices                 formulas, inventories, per-component detail, and the diagrams
 Sources                    grouped, with what each one supports, its self-declared status
                            such as draft or WIP or a stale date, and what you did not read
 ```
