@@ -1,15 +1,15 @@
 {
-  "name": "skills",
+  "name": "hungphan-skills",
   "owner": {
     "name": "hung-phan"
   },
   "metadata": {
-    "description": "General-purpose research and writing skills — document synthesis, cross-document mapping, and reasoning memos.",
+    "description": "General-purpose research and writing skills \u2014 document synthesis, cross-document mapping, and reasoning memos.",
     "version": "0.1.0"
   },
   "plugins": [
     {
-      "name": "skills",
+      "name": "hungphan-skills",
       "source": "./",
       "description": "Document synthesis, cross-document mapping, and reasoning-memo writing",
       "category": "productivity"

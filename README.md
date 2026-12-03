@@ -1,4 +1,4 @@
-# Skills
+# hungphan-skills
 
 A Claude Code plugin of general-purpose research and writing skills. The repo is flat: one
 directory per skill under `skills/`, each triggered independently by its own description.
@@ -10,15 +10,15 @@ directory per skill under `skills/`, each triggered independently by its own des
 Register as a plugin marketplace, then install:
 
 ```
-/plugin marketplace add hung-phan/skills
-/plugin install skills@skills
+/plugin marketplace add hung-phan/hungphan-skills
+/plugin install hungphan-skills@hungphan-skills
 ```
 
 ### Local install (for development)
 
 ```bash
 claude plugin marketplace add ./
-claude plugin install skills@skills
+claude plugin install hungphan-skills@hungphan-skills
 ```
 
 ## How to Use

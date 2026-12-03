@@ -1,6 +1,6 @@
 {
-  "name": "skills",
-  "description": "General-purpose research and writing skills. Ships synthesis-memo — read a scattered set of related documents, specs, wikis, tickets and code, map where they agree, conflict and leave gaps, then write a first-person reasoning memo that lands on a position and a list of open questions.",
+  "name": "hungphan-skills",
+  "description": "General-purpose research and writing skills. Ships synthesis-memo \u2014 read a scattered set of related documents, specs, wikis, tickets and code, map where they agree, conflict and leave gaps, then write a first-person reasoning memo that lands on a position and a list of open questions.",
   "version": "0.1.0",
   "author": {
     "name": "hung-phan"
