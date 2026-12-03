@@ -12,7 +12,28 @@ The reason these all need fixing is the same. A synthesis memo is read by people
 know what is true and what you think. Anything about the *process* of finding out, or about
 how good someone else's document is, spends the reader's attention without paying it back.
 
-## 1. Self-correction narration
+## 1. Characterization instead of the fact
+
+The most common tell. A characterization stands where the fact should be, with a metaphorical
+verb, no main verb, and a closing aphorism.
+
+| Draft | Keep |
+|---|---|
+| "**Survives only as a rate.** Denominator of play rate and skip rate, aggregated to widget. Nothing downstream can ask which source produced the row." | "**No source information is kept.** We only get play rate and skip rate per widget. So we cannot tell which source an entry came from." |
+| "A sequence nobody can slice is an archive." | "If we cannot slice it, it is storage we cannot query." |
+| "A target attached, nobody holding it." | "There is a target, and no owner." |
+| "Readiness runs opposite to the plan." | "The plan picks the least ready surface." |
+
+Three rules cover it.
+
+- **Lead with the fact, not your name for it.** "No source information is kept" is checkable.
+  "Survives only as a rate" is your reading of it.
+- **Plain verbs, and say "we".** Data is written or it is not. It does not survive or die, and
+  fields do not go to die. "We cannot tell" beats "nothing downstream can ask".
+- **Cut the last line if it only restates the point more memorably.** Keep it only when it is
+  a consequence the reader could not derive.
+
+## 2. Self-correction narration
 
 The draft wants to show its work. The reader does not need the learning curve, and narrating
 a correction makes a finding sound like a mistake.
@@ -27,7 +48,7 @@ a correction makes a finding sound like a mistake.
 
 The test: if removing the clause loses no fact, it was narration.
 
-## 2. Deference
+## 3. Deference
 
 Praising a source is not a finding, and borrowing its judgment as your conclusion means the
 memo has no author.
@@ -42,7 +63,7 @@ memo has no author.
 
 Describe what the source says. Then say what you make of it, marked as yours.
 
-## 3. Throat-clearing
+## 4. Throat-clearing
 
 Announcing content instead of delivering it. The fix is almost always a bold label.
 
@@ -58,7 +79,7 @@ Announcing content instead of delivering it. The fix is almost always a bold lab
 | "One thing I would ask before any of it." | "First, one question." |
 | "That sentence is where I expected to stop. It is not the whole picture, because the data does exist." | "**The data does exist, though.**" |
 
-## 4. Reading-method narration
+## 5. Reading-method narration
 
 The reader does not need to watch you lay documents side by side.
 
@@ -69,7 +90,7 @@ The reader does not need to watch you lay documents side by side.
 | "2 other docs reach the same conclusion from different directions." / "3 independent arrivals at one answer." | "Switchyard hits the same wall and logs it as a risk: [quote]" |
 | "Switchyard is worth reading next to this, because it builds the in-run half of my assumption." | "Switchyard builds the in-run half, and goes further than any planning doc on the record itself." |
 
-## 5. Paragraphs that are really lists
+## 6. Paragraphs that are really lists
 
 3 parallel claims in a paragraph is a list that has not been formatted yet. Bold the
 claim, bullet the evidence, and a reader can scan the memo in 30 seconds, then come back
@@ -89,7 +110,7 @@ Keep:
 > session stitching, no ordered action log. The design note says the same about the request
 > layer: **"state exists only at request scope."**
 
-## 6. Marking your own view
+## 7. Marking your own view
 
 Pick one marker and use it consistently, so a reader skimming can tell evidence from
 judgment without re-reading.
@@ -102,7 +123,7 @@ judgment without re-reading.
 Avoid stacking these. If 3 consecutive paragraphs are all marked as your read, the
 evidence has gone missing.
 
-## 7. Things that look like tightening but are damage
+## 8. Things that look like tightening but are damage
 
 - Dropping a hedge. "may have regressed" to "regressed" is a different claim.
 - Merging 2 numbers into a comparative. "p95 went 180 ms to 240 ms" to "latency got worse"
@@ -112,7 +133,7 @@ evidence has gone missing.
 - Replacing a specific name with a role. "Dana asked" is checkable; "someone raised a
   concern" is not.
 
-## 8. Mechanical pass
+## 9. Mechanical pass
 
 Last, not first, because these rules will happily shorten a sentence into a wrong one.
 

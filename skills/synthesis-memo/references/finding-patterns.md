@@ -117,7 +117,7 @@ table is written; a sampler's probabilities computed and not logged; a component
 nothing where a sibling component logs everything, switchable in a config file.
 
 **How to spot it.** Read the write path, not the read path. Publish lists, column allowlists,
-serializers and DTO mappers are where fields go to die.
+serializers and DTO mappers are where fields get dropped.
 
 ## 7. Configured versus serving
 
