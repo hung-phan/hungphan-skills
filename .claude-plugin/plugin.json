@@ -1,7 +1,7 @@
 {
   "name": "hungphan-skills",
   "description": "General-purpose research, writing and product skills. synthesis-memo reads a scattered set of documents, specs, tickets and code, maps where they agree, conflict and leave gaps, and writes a first-person reasoning memo. build-product takes a product idea through 4 gates: memo, fast proof of concept, eval-driven hardening, and a shareable magic moment.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "hung-phan"
   },
