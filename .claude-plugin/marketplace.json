@@ -4,14 +4,14 @@
     "name": "hung-phan"
   },
   "metadata": {
-    "description": "General-purpose research and writing skills \u2014 document synthesis, cross-document mapping, and reasoning memos.",
+    "description": "General-purpose research, writing and product skills: document synthesis, reasoning memos, and a 4-gate product framework.",
     "version": "0.1.0"
   },
   "plugins": [
     {
       "name": "hungphan-skills",
       "source": "./",
-      "description": "Document synthesis, cross-document mapping, and reasoning-memo writing",
+      "description": "Document synthesis, reasoning memos, and a 4-gate product-building framework",
       "category": "productivity"
     }
   ]

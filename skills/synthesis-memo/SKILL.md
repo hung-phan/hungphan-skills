@@ -5,9 +5,10 @@ description: >
   the simple version in your own words. Use this whenever several documents, specs, wikis,
   tickets or code have to be made sense of together. It answers what is actually true, what is
   contested, what is missing, and whether efforts overlap. Also use it when someone hands over
-  1 doc and asks what you think, but the honest answer depends on more than that doc. On the
-  other docs, the comment threads, or what the code does. Also use it for a "thoughts" / "food for thought" / "where we stand" /
-  "mapping" doc. Covers the research method and the writing voice together, because the voice
+  1 doc and asks what you think, and the honest answer depends on the other docs, the comment
+  threads, or what the code does. Also use it for a "thoughts", "food for thought", "where we
+  stand" or "mapping" doc, and to research the problem before a product memo (see
+  build-product). Covers the research method and the writing voice together, because the voice
   only works if the research was gathered this way.
 ---
 

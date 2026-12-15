@@ -30,6 +30,8 @@ describe the task. You can also invoke one by name.
 /synthesis-memo here are 6 docs on the ingestion rewrite — what do we actually know?
 /synthesis-memo read this RFC and tell me what you think
 /synthesis-memo do these two roadmaps overlap, and what is missing from both?
+/build-product I want to build an app that turns voice notes into meeting minutes — what is the MVP?
+/build-product review this PRD: which gate is it really at?
 ```
 
 `synthesis-memo` reads every source in full — including the comment threads and the code,
@@ -46,10 +48,15 @@ stays small.
   marketplace.json                   # marketplace manifest, so the repo installs directly
 skills/
   synthesis-memo/
-    SKILL.md                         # the auto-loaded skill — the 4-phase method
+    SKILL.md                         # research, grade, think critically, write the simple version
     references/                      # read on demand by the skill, not preloaded
       voice.md                       # the memo voice, with before/after pairs
       finding-patterns.md            # the finding shapes to map for, with worked examples
+      memo-shape.md                  # section skeleton, appendix rule, diagrams, companions
+  build-product/
+    SKILL.md                         # the 4 gates: memo, proof of concept, harden, memorable
+    references/
+      templates.md                   # memo, scope-cut list, behavior sheet, time-to-magic
 LICENSE
 README.md
 ```
@@ -62,6 +69,7 @@ README.md
 | Skill | Description |
 |-------|-------------|
 | [`synthesis-memo`](skills/synthesis-memo/SKILL.md) | Read a scattered set of related documents, specs, wikis, tickets and code, map where they agree, conflict and leave gaps, then write a first-person reasoning memo that lands on a position and a list of open questions. |
+| [`build-product`](skills/build-product/SKILL.md) | Take a product idea through 4 gates, each with one artifact and one exit test: a 5-question memo, a proof of concept in 1 to 2 weeks, a behavior sheet with an eval and 2 thresholds per row, and a short path to a shareable magic moment. |
 
 ## Contributing
 
