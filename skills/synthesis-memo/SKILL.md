@@ -7,7 +7,8 @@ description: >
   Also use it when someone hands over 1 doc and asks what you think, and the honest answer
   depends on other docs, the comment threads, or the code. Also use it for a "thoughts", "food
   for thought", "where we stand" or "mapping" doc, and to research a problem before a product
-  memo (see build-product).
+  memo (see build-product). With more than 2 sources, it splits the reading across parallel
+  agents and keeps the comparing for itself.
 ---
 
 # Synthesis memo
@@ -29,6 +30,31 @@ added to make its own case.
   between them is often the best finding.
 - **Follow the citations.** The docs that govern are often not the ones you were handed.
 - **List what you did not read.** Put the list in the memo.
+
+### Split the reading across agents
+
+With more than 2 sources, do not read them all in your own context. Give each source group to a
+separate agent, and keep the comparing for yourself. This saves your context for the reasoning,
+and a reader who has not seen your thesis cannot bend the sources toward it.
+
+- **1 reader per source group:** 1 doc with its comments, 1 repo, 1 channel. Run them in parallel.
+- **Do not share your thesis.** Give the question, not your answer. To test a claim, send 1 reader
+  to argue for it and 1 to argue against it.
+- **Ask for graded claims, not a summary.** Use this brief:
+
+  ```
+  Question: <the question, in 1 line>
+  Read: <the sources, in full, including comments and linked code>
+  Return, for each claim: the claim, its grade (read / asserted / contested / unmeasured),
+  the exact location, and a verbatim quote where one exists.
+  Also return: open questions in the threads, disagreements with both sides, and what you
+  could not read. Do not summarize. Do not recommend.
+  ```
+
+- **A reader's "read it myself" is "asserted" to you.** Before a claim carries the argument, open
+  its location and check it yourself. Readers drop hedges and misquote, the same way drafts do.
+- **The seams are yours.** Readers find claims. Only the agent holding all their outputs can see
+  the same finding in 2 vocabularies, or 1 capability in 3 places.
 
 ## 2. Grade what you find
 
