@@ -57,6 +57,8 @@ skills/
     SKILL.md                         # the 4 gates: memo, proof of concept, harden, memorable
     references/
       templates.md                   # memo, scope-cut list, behavior sheet, time-to-magic
+  delegate-and-verify/
+    SKILL.md                         # divide, brief, verify, merge, clean up
 LICENSE
 README.md
 ```
@@ -70,6 +72,7 @@ README.md
 |-------|-------------|
 | [`synthesis-memo`](skills/synthesis-memo/SKILL.md) | Read a scattered set of related documents, specs, wikis, tickets and code, map where they agree, conflict and leave gaps, then write a first-person reasoning memo that lands on a position and a list of open questions. |
 | [`build-product`](skills/build-product/SKILL.md) | Take a product idea through 4 gates, each with one artifact and one exit test: a 5-question memo, a proof of concept in 1 to 2 weeks, a behavior sheet with an eval and 2 thresholds per row, and a short path to a shareable magic moment. |
+| [`delegate-and-verify`](skills/delegate-and-verify/SKILL.md) | Divide work into independent tasks for agents and subagents, brief each one completely, treat each result as a claim, and verify the work with commands and exit codes before you merge or release it. |
 
 ## Contributing
 
