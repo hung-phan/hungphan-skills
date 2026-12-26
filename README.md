@@ -1,11 +1,13 @@
 # hungphan-skills
 
-A Claude Code plugin of general-purpose research and writing skills. The repo is flat: one
+A plugin of general-purpose research and writing skills for Claude Code and Codex. The repo is flat: one
 directory per skill under `skills/`, each triggered independently by its own description.
 
 **Author**: [hung-phan](https://github.com/hung-phan)
 
 ## Install
+
+### Claude Code
 
 Register as a plugin marketplace, then install:
 
@@ -20,6 +22,18 @@ Register as a plugin marketplace, then install:
 claude plugin marketplace add ./
 claude plugin install hungphan-skills@hungphan-skills
 ```
+
+### Codex
+
+Codex reads the same `.claude-plugin/marketplace.json`, so no extra files are needed:
+
+```bash
+codex plugin marketplace add hung-phan/hungphan-skills
+codex plugin add hungphan-skills@hungphan-skills
+```
+
+For development, use `codex plugin marketplace add ./` instead. To update, run
+`codex plugin marketplace upgrade hungphan-skills`, then the `codex plugin add` command again.
 
 ## How to Use
 
