@@ -1,6 +1,6 @@
 {
   "name": "hungphan-skills",
-  "description": "General-purpose research, writing and product skills. synthesis-memo reads a scattered set of documents, specs, tickets and code, maps where they agree, conflict and leave gaps, and writes a first-person reasoning memo. build-product takes a product idea through 4 gates: memo, fast proof of concept, eval-driven hardening, and a shareable magic moment. delegate-and-verify divides work into tasks for agents and subagents, briefs each one, and verifies the results before they are accepted.",
+  "description": "General-purpose research, writing and product skills. synthesis-memo reads a scattered set of documents, specs, tickets and code, maps where they agree, conflict and leave gaps, and writes a first-person reasoning memo. build-product takes a product idea through 4 gates: memo, fast proof of concept, eval-driven hardening, and a shareable magic moment. delegate-and-verify divides work into tasks for agents and subagents, briefs each one, and verifies the results before they are accepted. backlog-tasks uses Backlog.md as the task queue and decision record for that work.",
   "version": "0.4.0",
   "author": {
     "name": "hung-phan"
@@ -24,6 +24,7 @@
   "skills": [
     "./skills/synthesis-memo",
     "./skills/build-product",
-    "./skills/delegate-and-verify"
+    "./skills/delegate-and-verify",
+    "./skills/backlog-tasks"
   ]
 }
