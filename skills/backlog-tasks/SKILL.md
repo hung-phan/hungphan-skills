@@ -47,8 +47,8 @@ hand, because the command also updates the links and the history.
 
 ## 2. Brief
 
-Give the agent the task id. Tell it to read `backlog task <id>` and to add its progress with
-`backlog task edit <id> --append-notes "<note>"`.
+Give the agent the task id. Tell it to read `backlog task <id>`. Tell it to add its progress, and each approach that did not
+work, with `backlog task edit <id> --append-notes "<note>"`.
 
 ## 3. Verify and finish
 
