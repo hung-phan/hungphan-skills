@@ -75,6 +75,8 @@ skills/
     SKILL.md                         # divide, brief, verify, merge, clean up
   backlog-tasks/
     SKILL.md                         # Backlog.md commands for each delegate-and-verify step
+  explain-then-try/
+    SKILL.md                         # record a long search, explain all results, test the explanation
 LICENSE
 README.md
 ```
@@ -90,6 +92,7 @@ README.md
 | [`build-product`](skills/build-product/SKILL.md) | Take a product idea through 4 gates, each with one artifact and one exit test: a 5-question memo, a proof of concept in 1 to 2 weeks, a behavior sheet with an eval and 2 thresholds per row, and a short path to a shareable magic moment. |
 | [`delegate-and-verify`](skills/delegate-and-verify/SKILL.md) | Divide work into independent tasks for agents and subagents, brief each one completely, treat each result as a claim, and verify the work with commands and exit codes before you merge or release it. |
 | [`backlog-tasks`](skills/backlog-tasks/SKILL.md) | Use Backlog.md as the task queue and decision record for work divided across agents and worktrees: ready tasks, claims, acceptance criteria as the gate, decisions with evidence and rejected alternatives. |
+| [`explain-then-try`](skills/explain-then-try/SKILL.md) | Keep one document for a long search: each path with its evidence, one explanation for all results, and the next test. Explain before you try more, so that the next session starts from what the last one learned. |
 
 ## Contributing
 
